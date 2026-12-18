@@ -1,0 +1,2 @@
+QA retest marker for TDL-132 (vitest-coverage)
+Updated: 2026-12-18
