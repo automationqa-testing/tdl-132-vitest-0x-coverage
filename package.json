@@ -4,6 +4,9 @@
   "private": true,
   "description": "QA test repo for TDL-132: TypeScript project on vitest 0.34.6 (before 1.0) to check vitest-coverage.",
   "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "vitest run",
